@@ -1,0 +1,16 @@
+@use './avanzados/variables';
+@use './base/reset';
+
+@use './componentes/botones';
+@use './componentes/cards';
+@use './componentes/etiquetas';
+
+@use './avanzados/mixin';
+@use './avanzados/extend';
+
+
+@use './base/header';
+@use './pages/index';
+@use './pages/top-anime';
+@use './base/footer';
+

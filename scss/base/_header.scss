@@ -1,0 +1,61 @@
+@use '../avanzados/variables' as *;
+@use '../avanzados/mixin' as *;
+@use '../avanzados/extend' as *;
+
+
+.header-principal {
+    background-color: $color-header;
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    /* Position sticky para que quede fijo al scroll */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    .contenedor-header {
+        @extend %contenedor-centrado;
+      /*   max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px; */
+        /* Flexbox para alinear logo y navegación */
+        @include flex(space-between, center);
+
+        @include mobile {
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+
+        .logo {
+            color: $color-blanco;
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .navegacion {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            text-align: center;
+
+            .nav-enlace {
+                color: white;
+                text-decoration: none;
+                padding: 0.5rem 1rem;
+                border-radius: 4px;
+
+                &:hover {
+                    background-color: $color-negro;
+                }
+
+                &.nav-activo {
+                    background-color: #6c757d47;
+                }
+            }
+
+        }
+
+    }
+
+}

@@ -1,0 +1,40 @@
+/* $nombre : valor */
+
+$color-primario: #667eea; // color usado en botones
+$color-primario-oscuro: #764ba2;
+$color-acento: #f39c12;
+
+// Colores adicionales  
+$color-header: #d5a021; // fondo del header
+$color-hero-start: #700a72; // inicio del gradiente hero
+$color-hero-end: #c83590; // fin del gradiente hero
+$color-hero-fallback: #a49694; // color de fondo fallback
+
+$color-blanco: #ffffff;
+$color-negro: #333333;
+$color-gris: #666666;
+$color-fondo: #f5f5f5;
+
+// COLORES - Etiquetas de categorías
+$color-accion: #e74c3c;
+$color-aventura: #3498db;
+$color-scifi: #9b59b6;
+$color-thriller: #34495e;
+
+// BREAKPOINTS
+$breakpoint-xs: 576px;
+$breakpoint-mobile: 768px;
+$breakpoint-lg: 992px;
+
+// LAYOUT
+$ancho-maximo: 1200px;
+$ancho-maximo-ranking: 900px;
+$padding-contenedor: 20px;
+
+// ESPACIADO - Sistema de espaciado consistente
+$espacio-xs: 0.5rem; // 8px
+$espacio-sm: 1rem; // 16px
+$espacio-md: 1.5rem; // 24px
+$espacio-lg: 2rem; // 32px
+$espacio-xl: 3rem; // 48px
+$espacio-xxl: 4rem; // 64px
