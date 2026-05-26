@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeList - Version 1 CSS</title>
+    <!-- Bootstrap -->   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header con Flexbox -->
+    <header class="header-principal">
+        <div class="contenedor-header">
+            <h1 class="logo">AnimeList</h1>
+            <nav class="navegacion">
+                <a href="index.html" class="nav-enlace nav-activo">Inicio</a>
+                <a href="pages/top-anime.html" class="nav-enlace">Top Anime</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="seccion-hero">
+        <div class="contenido-hero">
+            <h2 class="titulo-hero">Descubre el Mejor Anime</h2>
+            <p class="texto-hero">Explora nuestra colección de series japonesas</p>
+            <a href=" pages/top-anime.html" class="boton-primario">Ver Ranking</a>
+        </div>
+    </section>
+
+    <!-- Grid de Cards con Flexbox -->
+    <section class="seccion-destacados">
+        <div class="container">
+            <h3 class="titulo-seccion">Destacados del Mes</h3>
+            
+            <div class="grid-cards">
+                <!-- Card 1 -->
+                <article class="card-anime">
+                    <div class="card-imagen">
+                        <img class="attack-of-titan"  src="./img/levy-attackOnTitan-box.webp" alt="Attack on Titan">
+                    </div>
+                    <div class="card-info">
+                        <h4 class="card-titulo">Attack on Titan</h4>
+                        <p class="card-rating">⭐ 9.2/10</p>
+                        <p class="card-descripcion">Una épica historia de supervivencia</p>
+                        <span class="etiqueta etiqueta-accion">Acción</span>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="card-anime">
+                    <div class="card-imagen">
+                        <img src="https://es.web.img2.acsta.net/c_310_420/pictures/19/09/18/13/46/0198270.jpg" alt="Demon Slayer">
+                    </div>
+                    <div class="card-info">
+                        <h4 class="card-titulo">Demon Slayer</h4>
+                        <p class="card-rating">⭐ 8.9/10</p>
+                        <p class="card-descripcion">Un viaje para salvar a su hermana</p>
+                        <span class="etiqueta etiqueta-aventura">Aventura</span>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="card-anime">
+                    <div class="card-imagen">
+                        <img src="https://hips.hearstapps.com/hmg-prod/images/my-hero-academia-temporada-1-669b90e8e7aeb.jpg?crop=1xw:1xh;center,top&resize=1200:*" alt="My Hero Academia">
+                    </div>
+                    <div class="card-info">
+                        <h4 class="card-titulo">My Hero Academia</h4>
+                        <p class="card-rating">⭐ 8.7/10</p>
+                        <p class="card-descripcion">Héroes en entrenamiento</p>
+                        <span class="etiqueta etiqueta-accion">Acción</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 AnimeList - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
